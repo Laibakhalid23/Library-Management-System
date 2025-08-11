@@ -1,0 +1,6 @@
+﻿  Book.cpp
+  Library.cpp
+C:\Users\hp\source\repos\Library Management System\Library.cpp(26,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  main.cpp
+  Generating Code...
+  Library Management System.vcxproj -> C:\Users\hp\source\repos\Library Management System\x64\Debug\Library Management System.exe
